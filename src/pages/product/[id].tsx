@@ -26,7 +26,7 @@ const ProductDetail = () => {
         alt={product.title}
         width={400}
         height={400}
-        className="rounded-lg mx-auto"
+        className="rounded-lg mx-auto hover:scale-110 transition-transform duration-300"
           />
         </div>
 

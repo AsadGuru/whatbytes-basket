@@ -25,17 +25,17 @@ const Footer = () => {
           <h3 className="font-semibold text-xl">Follow Us</h3>
           <div className="flex space-x-2 mt-2">
             <span>
-              <a href="#">
+              <a href="https://www.facebook.com/">
                 <Image src={fbSvg} alt="facebook" width={44} height={44} />
               </a>
             </span>
             <span>
-              <a href="#">
+              <a href="https://www.instagram.com/"> 
                 <Image src={igSvg} alt="instagram" width={44} height={44} />
               </a>
             </span>
             <span>
-              <a href="#">
+              <a href="https://www.twitter.com/">
                 <Image src={twSvg} alt="twitter" width={44} height={44} />
               </a>
             </span>

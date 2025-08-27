@@ -24,3 +24,9 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.image-container:hover .product-image {
+  object-fit: cover !important;
+  transform: scale(1.15);
+  transition: transform 0.3s ease;
+}
